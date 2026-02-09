@@ -21,7 +21,7 @@ function App() {
   }, [theme]);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/libuli-app">
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
